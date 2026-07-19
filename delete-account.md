@@ -1,5 +1,7 @@
 # Account Deletion Request
 
+**Last Updated: July 19, 2026**
+
 If you wish to delete your account and remove all personal information associated with your use of the **Tallmate** application, please follow the steps outlined below.
 
 ---
